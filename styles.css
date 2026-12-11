@@ -124,6 +124,79 @@ h1 em, h2 em { font-family: Georgia, serif; font-weight: 400; }
 .project-meta h3 { margin: 0; font-size: 20px; }
 .project-meta p { grid-column: 1; margin: 4px 0 0; color: #77777e; font-size: 11px; }
 .project-meta span { grid-column: 2; grid-row: 1 / 3; align-self: center; font-size: 11px; }
+.challenge-board {
+  margin-top: 70px;
+  display: grid;
+  grid-template-columns: .7fr 1.3fr;
+  gap: 24px;
+  background: var(--ink);
+  color: white;
+  border-radius: 18px;
+  padding: 38px;
+}
+.challenge-copy h3 {
+  margin: 36px 0 0;
+  max-width: 360px;
+  font-size: 42px;
+  line-height: 1;
+  letter-spacing: -.05em;
+}
+.challenge-copy .section-index { color: var(--lime); }
+.challenge-task {
+  background: #10121b;
+  border: 1px solid rgba(255,255,255,.12);
+  border-radius: 12px;
+  padding: 22px;
+}
+.challenge-tabs { display: flex; gap: 8px; margin-bottom: 18px; }
+.challenge-tab {
+  border: 1px solid rgba(255,255,255,.16);
+  background: transparent;
+  color: #aaaab4;
+  border-radius: 100px;
+  padding: 8px 14px;
+  font: 700 11px "Manrope", sans-serif;
+  cursor: pointer;
+}
+.challenge-tab.active { background: var(--lime); color: var(--ink); border-color: var(--lime); }
+.challenge-task p { color: #b0afb7; font-size: 13px; }
+.challenge-task pre {
+  margin: 12px 0;
+  padding: 16px;
+  overflow-x: auto;
+  border-radius: 8px;
+  background: #090a10;
+  color: #c7ff3c;
+  font-family: Consolas, monospace;
+  line-height: 1.6;
+}
+.challenge-task label { display: block; margin: 14px 0 8px; color: #8f909a; font-size: 11px; }
+.challenge-task input {
+  width: calc(100% - 160px);
+  height: 46px;
+  border: 1px solid rgba(255,255,255,.14);
+  border-radius: 8px;
+  background: #171927;
+  color: white;
+  padding: 0 14px;
+  font: 13px "Manrope", sans-serif;
+  outline: none;
+}
+.challenge-task input:focus { border-color: var(--lime); }
+.challenge-submit {
+  height: 46px;
+  margin-left: 8px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--lime);
+  color: var(--ink);
+  padding: 0 18px;
+  font: 800 12px "Manrope", sans-serif;
+  cursor: pointer;
+}
+.challenge-result { min-height: 20px; margin: 12px 0 0; }
+.challenge-result.success { color: var(--lime) !important; }
+.challenge-result.error { color: #ff9e62 !important; }
 
 .about { background: var(--ink); color: white; }
 .about .section-index { color: #aeadb6; }
@@ -179,4 +252,8 @@ footer p { text-align: center; color: #77777e; font-size: 11px; }
   .stats strong { font-size: 32px; }
   footer { height: 150px; padding: 30px 20px; grid-template-columns: 1fr; gap: 24px; }
   .socials { justify-content: flex-start; flex-wrap: wrap; }
+  .challenge-board { grid-template-columns: 1fr; padding: 24px 16px; }
+  .challenge-copy h3 { font-size: 34px; margin: 24px 0; }
+  .challenge-task input { width: 100%; }
+  .challenge-submit { width: 100%; margin: 10px 0 0; }
 }
